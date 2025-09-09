@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    height: auto;
+    background-color: #D8D6F2;
+}
+
+.logo-title {
+    font-family: "Open Sans", sans-serif;
+    color: #0055A4;
+}
+
+.logo-container {
+    padding-left: 28px;
+    padding-bottom: 23px;
+    padding-top: 23px;
+}
+
+.registration-container {
+    width: 50%;
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+.registration-title {
+    font-family: "Open Sans", sans-serif;
+    color: #000000;
+}
+
+.title-container {
+    padding-top: 100px;
+    margin-bottom: 50px;
+}
+
+.form-input {
+    width: 70%;
+    display: block;
+    border: 3px solid #C8C6F2;
+    border-radius: 5px;
+    background-color: transparent;
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    color: #000000;
+    padding: 16px 21px;
+    margin-bottom: 48px;
+}
+
+.form-submit {
+    width: 77%;
+    border: none;
+    border-radius: 5px;
+    background-color: #0055A4;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-family: "Open Sans", sans-serif;
+    color: #ffffff;
+}
+
+.form-container {
+    margin-left: 100px;
+}
+
+.img-teachers-container {
+    width: 50%;
+    height: 100vh;
+    background-image: url(../img/teachers.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.img-students-container {
+    width: 50%;
+    height: 100vh;
+    background-image: url(../img/students.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+main {
+    display: flex;
+}
+
+footer {
+    height: auto;
+    background-color: #D8D6F2;
+}
+
+.copyright-text {
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    color: #000000;
+    margin-right: 80px;
+}
+
+.footer-link {
+    font-size: 1rem;
+    font-family: "Open Sans", sans-serif;
+    color: #000000;
+    text-decoration: none;
+}
+
+.footer-text {
+    display: flex;
+    padding-left: 100px;
+    padding-bottom: 23px;
+    padding-top: 23px;
+}
